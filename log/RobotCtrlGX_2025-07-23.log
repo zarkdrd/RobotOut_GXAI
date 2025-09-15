@@ -1,0 +1,230 @@
+00:08:57.328 [I][0x7fce450f4c80] RobotCtrlGX Start
+00:08:58.681 [D][0x7fce450f4c80] CreateMsgHandler
+00:08:58.682 [D][0x7fce450f4c80] ASvrHandler::ASvrHandler
+00:08:58.705 [D][MsgHandlerThread] ASvrHandler::run
+00:08:58.705 [D][MsgHandlerThread] ASvrHandler::initAtBegin
+00:08:58.705 [D][MsgHandlerThread] ASvrHandler::readIniCfg
+00:08:58.706 [I][MsgHandlerThread] LaneType: 1.
+00:08:58.706 [I][MsgHandlerThread] m_nTmpPlateSvrUrl:http://127.0.0.1:7000/license-plate.
+00:08:58.706 [I][MsgHandlerThread] IsDigitalMan:1.
+00:08:58.706 [I][MsgHandlerThread] initSerialPort m_sSerialPort:/dev/ttyS0
+00:08:58.707 [E][MsgHandlerThread] Open serialport :/dev/ttyS0 fail!
+00:08:58.708 [D][MsgHandlerThread] ASvrHandler::createRobotHandle
+00:08:58.708 [I][MsgHandlerThread] 入口
+00:08:58.708 [I][MsgHandlerThread] m_pRobotCtrl 对象已正确初始化
+00:08:58.708 [D][MsgHandlerThread] 启动软件时发上电信息
+00:08:58.708 [D][MsgHandlerThread] ASvrHandler::initSpeaker
+00:08:58.708 [I][MsgHandlerThread] initSpeaker
+00:08:58.708 [D][MsgHandlerThread] applicationDirPath:/home/zarkdrd1/Code/RobotGXProAPI-master/RobotCtrlGX/tts_sample.wav
+00:08:58.708 [D][MsgHandlerThread] ASvrHandler::initTempPlate
+00:08:58.708 [I][MsgHandlerThread] 开始连接临牌--
+00:08:58.708 [I][RobotCtrl] aRobotCtrl::run
+00:08:58.708 [I][RobotCtrl] initSerialPort m_sSerialPort:/dev/ttyS1
+00:08:58.708 [D][SpeakerThread] speech init begin
+00:08:58.708 [E][RobotCtrl] Open serialport :/dev/ttyS1 fail!
+00:08:58.708 [I][RobotCtrl] thread RobotCtrl is started.
+00:08:58.708 [I][MsgHandlerThread] m_sRegPlateIp:127.0.0.1.
+00:08:58.708 [I][MsgHandlerThread] m_nRegPlatePort:10001.
+00:08:58.709 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:08:58.709 [I][MsgHandlerThread] 连接临牌成功--
+00:08:58.981 [I][MsgHandlerThread] 界面HTTP服务端口：7001。
+00:08:58.981 [I][MsgHandlerThread] 启动HTTP服务成功。
+00:08:58.982 [I][MsgHandlerThread] WebSocket Server started on port 9002.
+00:08:58.982 [I][MsgHandlerThread] thread MsgHandlerThread is started.
+00:08:58.982 [I][MsgHandlerThread] 欢迎使用自助发卡系统
+00:08:59.402 [D][0x7fce450f4c80] resizeEvent
+00:08:59.402 [D][0x7fce450f4c80] screenGeometry screenWidth:1440 , screenHeight:900
+00:08:59.434 [D][0x7fce450f4c80] Widget::initAllMovie
+00:08:59.711 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+00:08:59.711 [D][MsgHandlerThread] 发送临牌请求：FF010203FF
+00:08:59.788 [D][0x7fce450f4c80] resizeEvent
+00:08:59.788 [D][0x7fce450f4c80] screenGeometry screenWidth:1440 , screenHeight:900
+00:09:05.015 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+00:09:05.015 [D][MsgHandlerThread] 发送临牌请求：FF000202FF
+00:09:06.060 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+00:09:06.060 [D][MsgHandlerThread] 发送临牌请求：FF010100FF
+00:09:10.185 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+00:09:10.185 [D][MsgHandlerThread] 发送临牌请求：FF000101FF
+00:09:13.187 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: Wed Jul 23 00:08:58 2025
+00:09:18.189 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:09:19.190 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:09:19.296 [D][0x7fce450f4c80] keyPressEvent
+00:15:20.911 [I][0x7f99027f3c80] RobotCtrlGX Start
+00:15:21.900 [D][0x7f99027f3c80] CreateMsgHandler
+00:15:21.900 [D][0x7f99027f3c80] ASvrHandler::ASvrHandler
+00:15:21.907 [D][MsgHandlerThread] ASvrHandler::run
+00:15:21.907 [D][MsgHandlerThread] ASvrHandler::initAtBegin
+00:15:21.907 [D][MsgHandlerThread] ASvrHandler::readIniCfg
+00:15:21.907 [I][MsgHandlerThread] LaneType: 1.
+00:15:21.907 [I][MsgHandlerThread] m_nTmpPlateSvrUrl:http://127.0.0.1:7000/license-plate.
+00:15:21.907 [I][MsgHandlerThread] IsDigitalMan:1.
+00:15:21.907 [I][MsgHandlerThread] initSerialPort m_sSerialPort:/dev/ttyS0
+00:15:21.908 [E][MsgHandlerThread] Open serialport :/dev/ttyS0 fail!
+00:15:21.909 [D][MsgHandlerThread] ASvrHandler::createRobotHandle
+00:15:21.909 [I][MsgHandlerThread] 入口
+00:15:21.909 [I][MsgHandlerThread] m_pRobotCtrl 对象已正确初始化
+00:15:21.909 [D][MsgHandlerThread] 启动软件时发上电信息
+00:15:21.909 [D][MsgHandlerThread] ASvrHandler::initSpeaker
+00:15:21.909 [I][MsgHandlerThread] initSpeaker
+00:15:21.909 [D][MsgHandlerThread] applicationDirPath:/home/zarkdrd1/Code/RobotGXProAPI-master/RobotCtrlGX/tts_sample.wav
+00:15:21.909 [I][RobotCtrl] aRobotCtrl::run
+00:15:21.909 [D][MsgHandlerThread] ASvrHandler::initTempPlate
+00:15:21.909 [I][MsgHandlerThread] 开始连接临牌--
+00:15:21.909 [I][RobotCtrl] initSerialPort m_sSerialPort:/dev/ttyS1
+00:15:21.909 [D][SpeakerThread] speech init begin
+00:15:21.909 [I][MsgHandlerThread] m_sRegPlateIp:127.0.0.1.
+00:15:21.909 [I][MsgHandlerThread] m_nRegPlatePort:10001.
+00:15:21.909 [E][RobotCtrl] Open serialport :/dev/ttyS1 fail!
+00:15:21.909 [I][RobotCtrl] thread RobotCtrl is started.
+00:15:21.909 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:15:21.909 [I][MsgHandlerThread] 连接临牌成功--
+00:15:22.009 [I][MsgHandlerThread] 界面HTTP服务端口：7001。
+00:15:22.009 [I][MsgHandlerThread] 启动HTTP服务成功。
+00:15:22.010 [I][MsgHandlerThread] WebSocket Server started on port 9002.
+00:15:22.010 [I][MsgHandlerThread] thread MsgHandlerThread is started.
+00:15:22.010 [I][MsgHandlerThread] 欢迎使用自助发卡系统
+00:15:22.408 [D][0x7f99027f3c80] resizeEvent
+00:15:22.408 [D][0x7f99027f3c80] screenGeometry screenWidth:1440 , screenHeight:900
+00:15:22.426 [D][0x7f99027f3c80] Widget::initAllMovie
+00:15:22.760 [D][0x7f99027f3c80] resizeEvent
+00:15:22.760 [D][0x7f99027f3c80] screenGeometry screenWidth:1440 , screenHeight:900
+00:15:22.911 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+00:15:22.911 [D][MsgHandlerThread] 发送临牌请求：FF010203FF
+00:15:28.190 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+00:15:28.190 [D][MsgHandlerThread] 发送临牌请求：FF000202FF
+00:15:29.185 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+00:15:29.185 [D][MsgHandlerThread] 发送临牌请求：FF010100FF
+00:15:30.106 [D][0x7f99027f3c80] keyPressEvent
+00:24:57.890 [I][0x7f3bb5321c80] RobotCtrlGX Start
+00:24:59.024 [D][0x7f3bb5321c80] CreateMsgHandler
+00:24:59.024 [D][0x7f3bb5321c80] ASvrHandler::ASvrHandler
+00:24:59.025 [D][MsgHandlerThread] ASvrHandler::run
+00:24:59.026 [D][MsgHandlerThread] ASvrHandler::initAtBegin
+00:24:59.026 [D][MsgHandlerThread] ASvrHandler::readIniCfg
+00:24:59.026 [I][MsgHandlerThread] LaneType: 1.
+00:24:59.026 [I][MsgHandlerThread] m_nTmpPlateSvrUrl:http://127.0.0.1:7000/license-plate.
+00:24:59.026 [I][MsgHandlerThread] IsDigitalMan:1.
+00:24:59.026 [I][MsgHandlerThread] initSerialPort m_sSerialPort:/dev/ttyS0
+00:24:59.027 [E][MsgHandlerThread] Open serialport :/dev/ttyS0 fail!
+00:24:59.027 [D][MsgHandlerThread] ASvrHandler::createRobotHandle
+00:24:59.027 [I][MsgHandlerThread] 入口
+00:24:59.028 [I][MsgHandlerThread] m_pRobotCtrl 对象已正确初始化
+00:24:59.028 [D][MsgHandlerThread] 启动软件时发上电信息
+00:24:59.028 [D][MsgHandlerThread] ASvrHandler::initSpeaker
+00:24:59.028 [I][MsgHandlerThread] initSpeaker
+00:24:59.028 [D][MsgHandlerThread] applicationDirPath:/home/zarkdrd1/Code/RobotGXProAPI-master/RobotCtrlGX/tts_sample.wav
+00:24:59.028 [D][MsgHandlerThread] ASvrHandler::initTempPlate
+00:24:59.028 [I][MsgHandlerThread] 开始连接临牌--
+00:24:59.028 [I][MsgHandlerThread] m_sRegPlateIp:127.0.0.1.
+00:24:59.028 [I][MsgHandlerThread] m_nRegPlatePort:10001.
+00:24:59.028 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:24:59.028 [I][MsgHandlerThread] 连接临牌成功--
+00:24:59.030 [I][RobotCtrl] aRobotCtrl::run
+00:24:59.031 [D][SpeakerThread] speech init begin
+00:24:59.031 [I][RobotCtrl] initSerialPort m_sSerialPort:/dev/ttyS1
+00:24:59.031 [E][RobotCtrl] Open serialport :/dev/ttyS1 fail!
+00:24:59.031 [I][RobotCtrl] thread RobotCtrl is started.
+00:24:59.081 [I][MsgHandlerThread] 界面HTTP服务端口：7001。
+00:24:59.081 [I][MsgHandlerThread] 启动HTTP服务成功。
+00:24:59.081 [I][MsgHandlerThread] WebSocket Server started on port 9002.
+00:24:59.081 [I][MsgHandlerThread] thread MsgHandlerThread is started.
+00:24:59.081 [I][MsgHandlerThread] 欢迎使用自助发卡系统
+00:24:59.482 [D][0x7f3bb5321c80] resizeEvent
+00:24:59.482 [D][0x7f3bb5321c80] screenGeometry screenWidth:1440 , screenHeight:900
+00:24:59.822 [D][0x7f3bb5321c80] Widget::initAllMovie
+00:24:59.832 [D][0x7f3bb5321c80] resizeEvent
+00:24:59.832 [D][0x7f3bb5321c80] screenGeometry screenWidth:1440 , screenHeight:900
+00:25:00.030 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+00:25:00.030 [D][MsgHandlerThread] 发送临牌请求：FF010203FF
+00:25:03.267 [D][0x7f3bb5321c80] keyPressEvent
+00:49:15.209 [I][0x7fee3715bc80] RobotCtrlGX Start
+00:49:16.199 [D][0x7fee3715bc80] CreateMsgHandler
+00:49:16.199 [D][0x7fee3715bc80] ASvrHandler::ASvrHandler
+00:49:16.200 [D][MsgHandlerThread] ASvrHandler::run
+00:49:16.200 [D][MsgHandlerThread] ASvrHandler::initAtBegin
+00:49:16.200 [D][MsgHandlerThread] ASvrHandler::readIniCfg
+00:49:16.201 [I][MsgHandlerThread] LaneType: 1.
+00:49:16.201 [I][MsgHandlerThread] m_nTmpPlateSvrUrl:http://127.0.0.1:7000/license-plate.
+00:49:16.201 [I][MsgHandlerThread] IsDigitalMan:1.
+00:49:16.205 [I][MsgHandlerThread] initSerialPort m_sSerialPort:/dev/ttyS0
+00:49:16.211 [E][MsgHandlerThread] Open serialport :/dev/ttyS0 fail!
+00:49:16.211 [D][MsgHandlerThread] ASvrHandler::createRobotHandle
+00:49:16.211 [I][MsgHandlerThread] 入口
+00:49:16.211 [I][MsgHandlerThread] m_pRobotCtrl 对象已正确初始化
+00:49:16.211 [D][MsgHandlerThread] 启动软件时发上电信息
+00:49:16.211 [I][RobotCtrl] aRobotCtrl::run
+00:49:16.211 [D][MsgHandlerThread] ASvrHandler::initSpeaker
+00:49:16.211 [I][MsgHandlerThread] initSpeaker
+00:49:16.211 [D][MsgHandlerThread] applicationDirPath:/home/zarkdrd1/Code/RobotGXProAPI-master/RobotCtrlGX/tts_sample.wav
+00:49:16.211 [I][RobotCtrl] initSerialPort m_sSerialPort:/dev/ttyS1
+00:49:16.211 [D][MsgHandlerThread] ASvrHandler::initTempPlate
+00:49:16.211 [I][MsgHandlerThread] 开始连接临牌--
+00:49:16.211 [D][SpeakerThread] speech init begin
+00:49:16.212 [I][MsgHandlerThread] m_sRegPlateIp:127.0.0.1.
+00:49:16.212 [I][MsgHandlerThread] m_nRegPlatePort:10001.
+00:49:16.212 [E][RobotCtrl] Open serialport :/dev/ttyS1 fail!
+00:49:16.212 [I][RobotCtrl] thread RobotCtrl is started.
+00:49:16.212 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:49:16.212 [I][MsgHandlerThread] 连接临牌成功--
+00:49:16.286 [I][MsgHandlerThread] 界面HTTP服务端口：7001。
+00:49:16.286 [I][MsgHandlerThread] 启动HTTP服务成功。
+00:49:16.286 [I][MsgHandlerThread] WebSocket Server started on port 9002.
+00:49:16.286 [I][MsgHandlerThread] thread MsgHandlerThread is started.
+00:49:16.286 [I][MsgHandlerThread] 欢迎使用自助发卡系统
+00:49:16.652 [D][0x7fee3715bc80] resizeEvent
+00:49:16.652 [D][0x7fee3715bc80] screenGeometry screenWidth:1440 , screenHeight:900
+00:49:17.001 [D][0x7fee3715bc80] Widget::initAllMovie
+00:49:17.013 [D][0x7fee3715bc80] resizeEvent
+00:49:17.013 [D][0x7fee3715bc80] screenGeometry screenWidth:1440 , screenHeight:900
+00:49:17.214 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+00:49:17.214 [D][MsgHandlerThread] 发送临牌请求：FF010203FF
+01:24:51.369 [I][0x7f98c1c64c80] RobotCtrlGX Start
+01:24:52.743 [D][0x7f98c1c64c80] CreateMsgHandler
+01:24:52.743 [D][0x7f98c1c64c80] ASvrHandler::ASvrHandler
+01:24:52.744 [D][MsgHandlerThread] ASvrHandler::run
+01:24:52.744 [D][MsgHandlerThread] ASvrHandler::initAtBegin
+01:24:52.744 [D][MsgHandlerThread] ASvrHandler::readIniCfg
+01:24:52.745 [I][MsgHandlerThread] LaneType: 1.
+01:24:52.745 [I][MsgHandlerThread] m_nTmpPlateSvrUrl:http://127.0.0.1:7000/license-plate.
+01:24:52.745 [I][MsgHandlerThread] IsDigitalMan:1.
+01:24:52.745 [I][MsgHandlerThread] initSerialPort m_sSerialPort:/dev/ttyS0
+01:24:52.747 [E][MsgHandlerThread] Open serialport :/dev/ttyS0 fail!
+01:24:52.747 [D][MsgHandlerThread] ASvrHandler::createRobotHandle
+01:24:52.747 [I][MsgHandlerThread] 入口
+01:24:52.747 [I][MsgHandlerThread] m_pRobotCtrl 对象已正确初始化
+01:24:52.747 [D][MsgHandlerThread] 启动软件时发上电信息
+01:24:52.747 [D][MsgHandlerThread] ASvrHandler::initSpeaker
+01:24:52.747 [I][MsgHandlerThread] initSpeaker
+01:24:52.747 [D][MsgHandlerThread] applicationDirPath:/home/zarkdrd1/Code/RobotGXProAPI-master/RobotCtrlGX/tts_sample.wav
+01:24:52.747 [D][MsgHandlerThread] ASvrHandler::initTempPlate
+01:24:52.747 [I][RobotCtrl] aRobotCtrl::run
+01:24:52.747 [I][MsgHandlerThread] 开始连接临牌--
+01:24:52.747 [I][RobotCtrl] initSerialPort m_sSerialPort:/dev/ttyS1
+01:24:52.747 [I][MsgHandlerThread] m_sRegPlateIp:127.0.0.1.
+01:24:52.747 [I][MsgHandlerThread] m_nRegPlatePort:10001.
+01:24:52.747 [E][RobotCtrl] Open serialport :/dev/ttyS1 fail!
+01:24:52.747 [I][RobotCtrl] thread RobotCtrl is started.
+01:24:52.747 [D][SpeakerThread] speech init begin
+01:24:52.747 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+01:24:52.747 [I][MsgHandlerThread] 连接临牌成功--
+01:24:52.794 [I][MsgHandlerThread] 界面HTTP服务端口：7001。
+01:24:52.795 [I][MsgHandlerThread] 启动HTTP服务成功。
+01:24:52.795 [I][MsgHandlerThread] WebSocket Server started on port 9002.
+01:24:52.795 [I][MsgHandlerThread] thread MsgHandlerThread is started.
+01:24:52.797 [I][MsgHandlerThread] 欢迎使用自助发卡系统
+01:24:53.264 [D][0x7f98c1c64c80] resizeEvent
+01:24:53.264 [D][0x7f98c1c64c80] screenGeometry screenWidth:1440 , screenHeight:900
+01:24:53.280 [D][0x7f98c1c64c80] Widget::initAllMovie
+01:24:53.632 [D][0x7f98c1c64c80] resizeEvent
+01:24:53.632 [D][0x7f98c1c64c80] screenGeometry screenWidth:1440 , screenHeight:900
+01:24:53.749 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+01:24:53.750 [D][MsgHandlerThread] 发送临牌请求：FF010203FF
+01:24:59.052 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+01:24:59.053 [D][MsgHandlerThread] 发送临牌请求：FF000202FF
+01:25:00.098 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+01:25:00.098 [D][MsgHandlerThread] 发送临牌请求：FF010100FF
+01:25:04.185 [I][MsgHandlerThread] ASvrHandler::sltTriggerTmpPlateReg
+01:25:04.186 [D][MsgHandlerThread] 发送临牌请求：FF000101FF
+01:25:07.188 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: Wed Jul 23 01:24:52 2025
+01:25:12.189 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+01:25:13.191 [I][MsgHandlerThread] onTmpPlateError: Connection refused

@@ -1,0 +1,449 @@
+18:29:17.521 [I][0x7f0809038c80] RobotCtrlGX Start
+18:29:18.492 [D][0x7f0809038c80] CreateMsgHandler
+18:29:18.492 [D][0x7f0809038c80] ASvrHandler::ASvrHandler
+18:29:18.492 [D][MsgHandlerThread] ASvrHandler::run
+18:29:18.492 [D][MsgHandlerThread] ASvrHandler::initAtBegin
+18:29:18.492 [D][MsgHandlerThread] ASvrHandler::readIniCfg
+18:29:18.526 [I][MsgHandlerThread] LaneType: 1.
+18:29:18.526 [I][MsgHandlerThread] m_nTmpPlateSvrUrl:http://127.0.0.1:7000/license-plate.
+18:29:18.526 [I][MsgHandlerThread] IsDigitalMan:0.
+18:29:18.526 [I][MsgHandlerThread] DigitalManSvr:ws://127.0.0.1:8096/ATSDigitalHuman.
+18:29:18.526 [I][MsgHandlerThread] initSerialPort m_sSerialPort:/dev/ttyS0
+18:29:18.527 [E][MsgHandlerThread] Open serialport :/dev/ttyS0 fail!
+18:29:18.527 [D][MsgHandlerThread] ASvrHandler::createRobotHandle
+18:29:18.527 [I][MsgHandlerThread] 入口
+18:29:18.528 [I][MsgHandlerThread] m_pRobotCtrl 对象已正确初始化
+18:29:18.528 [D][MsgHandlerThread] 启动软件时发上电信息
+18:29:18.528 [D][MsgHandlerThread] ASvrHandler::initSpeaker
+18:29:18.528 [I][MsgHandlerThread] initSpeaker
+18:29:18.528 [D][MsgHandlerThread] applicationDirPath:/opt/Code/RobotGXProAPI-master/RobotCtrlGX/tts_sample.wav
+18:29:18.528 [D][SpeakerThread] speech init begin
+18:29:18.528 [D][MsgHandlerThread] ASvrHandler::initTempPlate
+18:29:18.528 [I][MsgHandlerThread] ArtcLog
+18:29:18.528 [I][RobotCtrl] aRobotCtrl::run
+18:29:18.528 [I][RobotCtrl] initSerialPort m_sSerialPort:/dev/ttyS1
+18:29:18.529 [E][RobotCtrl] Open serialport :/dev/ttyS1 fail!
+18:29:18.529 [I][RobotCtrl] thread RobotCtrl is started.
+18:29:18.571 [E][MsgHandlerThread] myOcr初始化失败
+18:29:18.621 [I][MsgHandlerThread] 界面HTTP服务端口：7001。
+18:29:18.621 [I][MsgHandlerThread] 启动HTTP服务成功。
+18:29:18.621 [I][MsgHandlerThread] thread MsgHandlerThread is started.
+18:29:18.621 [I][MsgHandlerThread] 欢迎使用自助发卡系统
+18:29:18.622 [D][SpeakerThread] sltSpeechText:欢迎使用自助发卡系统
+18:29:18.632 [D][SpeakerThread] delete file faild
+18:29:18.635 [I][SpeakerThread] 正在合成 ...
+
+18:29:18.637 [E][SpeakerThread] QTTSAudioGet failed, error code: 10102.
+
+18:29:18.638 [E][SpeakerThread] text_to_speech failed, error code: 10102.
+
+18:29:18.930 [D][0x7f0809038c80] resizeEvent
+18:29:18.930 [D][0x7f0809038c80] screenGeometry screenWidth:2878 , screenHeight:1482
+18:29:18.944 [D][0x7f0809038c80] resizeEvent
+18:29:18.944 [D][0x7f0809038c80] screenGeometry screenWidth:2878 , screenHeight:1482
+18:29:18.993 [D][0x7f0809038c80] Widget::initAllMovie
+18:29:23.138 [D][0x7f0809038c80] keyPressEvent
+22:24:23.622 [I][0x7f4f0b360c80] RobotCtrlGX Start
+22:24:24.569 [D][0x7f4f0b360c80] CreateMsgHandler
+22:24:24.569 [D][0x7f4f0b360c80] ASvrHandler::ASvrHandler
+22:24:24.569 [D][MsgHandlerThread] ASvrHandler::run
+22:24:24.569 [D][MsgHandlerThread] ASvrHandler::initAtBegin
+22:24:24.569 [D][MsgHandlerThread] ASvrHandler::readIniCfg
+22:24:24.601 [I][MsgHandlerThread] LaneType: 1.
+22:24:24.602 [I][MsgHandlerThread] m_nTmpPlateSvrUrl:http://127.0.0.1:7000/license-plate.
+22:24:24.602 [I][MsgHandlerThread] IsDigitalMan:0.
+22:24:24.602 [I][MsgHandlerThread] DigitalManSvr:ws://127.0.0.1:8096/ATSDigitalHuman.
+22:24:24.602 [I][MsgHandlerThread] initSerialPort m_sSerialPort:/dev/ttyS0
+22:24:24.605 [E][MsgHandlerThread] Open serialport :/dev/ttyS0 fail!
+22:24:24.605 [D][MsgHandlerThread] ASvrHandler::createRobotHandle
+22:24:24.605 [I][MsgHandlerThread] 入口
+22:24:24.605 [I][MsgHandlerThread] m_pRobotCtrl 对象已正确初始化
+22:24:24.605 [D][MsgHandlerThread] 启动软件时发上电信息
+22:24:24.605 [D][MsgHandlerThread] ASvrHandler::initSpeaker
+22:24:24.605 [I][MsgHandlerThread] initSpeaker
+22:24:24.605 [D][MsgHandlerThread] applicationDirPath:/opt/Code/RobotGXProAPI-master/RobotCtrlGX/tts_sample.wav
+22:24:24.605 [D][MsgHandlerThread] ASvrHandler::initTempPlate
+22:24:24.605 [I][MsgHandlerThread] ArtcLog
+22:24:24.606 [D][SpeakerThread] speech init begin
+22:24:24.606 [I][RobotCtrl] aRobotCtrl::run
+22:24:24.606 [I][RobotCtrl] initSerialPort m_sSerialPort:/dev/ttyS1
+22:24:24.606 [E][RobotCtrl] Open serialport :/dev/ttyS1 fail!
+22:24:24.606 [I][RobotCtrl] thread RobotCtrl is started.
+22:24:24.800 [E][MsgHandlerThread] myOcr初始化失败
+22:24:24.827 [I][MsgHandlerThread] 界面HTTP服务端口：7001。
+22:24:24.828 [I][MsgHandlerThread] 启动HTTP服务成功。
+22:24:24.828 [I][MsgHandlerThread] WebSocket Server started on port 9002.
+22:24:24.828 [I][MsgHandlerThread] thread MsgHandlerThread is started.
+22:24:24.828 [I][MsgHandlerThread] 欢迎使用自助发卡系统
+22:24:24.828 [D][SpeakerThread] sltSpeechText:欢迎使用自助发卡系统
+22:24:24.841 [I][SpeakerThread] 正在合成 ...
+
+22:24:24.844 [E][SpeakerThread] QTTSAudioGet failed, error code: 10102.
+
+22:24:24.846 [E][SpeakerThread] text_to_speech failed, error code: 10102.
+
+22:24:25.183 [D][0x7f4f0b360c80] resizeEvent
+22:24:25.184 [D][0x7f4f0b360c80] screenGeometry screenWidth:2878 , screenHeight:1482
+22:24:25.190 [D][0x7f4f0b360c80] Widget::initAllMovie
+22:24:25.199 [D][0x7f4f0b360c80] resizeEvent
+22:24:25.199 [D][0x7f4f0b360c80] screenGeometry screenWidth:2878 , screenHeight:1482
+22:26:06.703 [D][0x7f4f0b360c80] keyPressEvent
+22:30:09.950 [D][0x7f4f0b360c80] keyPressEvent
+22:30:10.098 [D][0x7f4f0b360c80] keyPressEvent
+22:30:10.098 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:3,sData:欢迎使用自助发卡系统
+22:30:13.102 [D][0x7f4f0b360c80] keyPressEvent
+22:30:13.234 [D][0x7f4f0b360c80] keyPressEvent
+22:30:13.234 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:3,sData:欢迎使用自助发卡系统
+22:30:14.329 [D][0x7f4f0b360c80] keyPressEvent
+22:30:14.421 [D][0x7f4f0b360c80] keyPressEvent
+22:30:14.421 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:3,sData:欢迎使用自助发卡系统
+22:30:15.134 [D][0x7f4f0b360c80] keyPressEvent
+22:30:15.134 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:15.250 [D][0x7f4f0b360c80] keyPressEvent
+22:30:16.010 [D][0x7f4f0b360c80] keyPressEvent
+22:30:16.010 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:16.532 [D][0x7f4f0b360c80] keyPressEvent
+22:30:16.532 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:16.840 [D][0x7f4f0b360c80] keyPressEvent
+22:30:16.840 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:17.044 [D][0x7f4f0b360c80] keyPressEvent
+22:30:17.375 [D][0x7f4f0b360c80] keyPressEvent
+22:30:17.637 [D][0x7f4f0b360c80] keyPressEvent
+22:30:17.777 [D][0x7f4f0b360c80] keyPressEvent
+22:30:17.777 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:18.025 [D][0x7f4f0b360c80] keyPressEvent
+22:30:18.025 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:18.217 [D][0x7f4f0b360c80] keyPressEvent
+22:30:18.218 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:18.543 [D][0x7f4f0b360c80] keyPressEvent
+22:30:18.543 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:21.730 [D][0x7f4f0b360c80] keyPressEvent
+22:30:21.930 [D][0x7f4f0b360c80] keyPressEvent
+22:30:22.152 [D][0x7f4f0b360c80] keyPressEvent
+22:30:22.877 [D][0x7f4f0b360c80] keyPressEvent
+22:30:22.877 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:23.065 [D][0x7f4f0b360c80] keyPressEvent
+22:30:23.065 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:23.252 [D][0x7f4f0b360c80] keyPressEvent
+22:30:23.252 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:24.394 [D][0x7f4f0b360c80] keyPressEvent
+22:30:24.567 [D][0x7f4f0b360c80] keyPressEvent
+22:30:24.821 [D][0x7f4f0b360c80] keyPressEvent
+22:30:24.821 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:25.707 [D][0x7f4f0b360c80] keyPressEvent
+22:30:25.708 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:26.663 [D][0x7f4f0b360c80] keyPressEvent
+22:30:27.091 [D][0x7f4f0b360c80] keyPressEvent
+22:30:27.091 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:27.293 [D][0x7f4f0b360c80] keyPressEvent
+22:30:27.293 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:27.531 [D][0x7f4f0b360c80] keyPressEvent
+22:30:27.531 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:27.749 [D][0x7f4f0b360c80] keyPressEvent
+22:30:28.103 [D][0x7f4f0b360c80] keyPressEvent
+22:30:28.356 [D][0x7f4f0b360c80] keyPressEvent
+22:30:28.613 [D][0x7f4f0b360c80] keyPressEvent
+22:30:28.682 [D][0x7f4f0b360c80] keyPressEvent
+22:30:28.682 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:29.119 [D][0x7f4f0b360c80] keyPressEvent
+22:30:29.120 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:29.391 [D][0x7f4f0b360c80] keyPressEvent
+22:30:29.734 [D][0x7f4f0b360c80] keyPressEvent
+22:30:30.035 [D][0x7f4f0b360c80] keyPressEvent
+22:30:30.533 [D][0x7f4f0b360c80] keyPressEvent
+22:30:30.784 [D][0x7f4f0b360c80] keyPressEvent
+22:30:31.027 [D][0x7f4f0b360c80] keyPressEvent
+22:30:31.027 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:31.251 [D][0x7f4f0b360c80] keyPressEvent
+22:30:31.251 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:31.449 [D][0x7f4f0b360c80] keyPressEvent
+22:30:31.803 [D][0x7f4f0b360c80] keyPressEvent
+22:30:32.045 [D][0x7f4f0b360c80] keyPressEvent
+22:30:32.263 [D][0x7f4f0b360c80] keyPressEvent
+22:30:32.263 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:32.422 [D][0x7f4f0b360c80] keyPressEvent
+22:30:32.654 [D][0x7f4f0b360c80] keyPressEvent
+22:30:32.821 [D][0x7f4f0b360c80] keyPressEvent
+22:30:33.041 [D][0x7f4f0b360c80] keyPressEvent
+22:30:33.041 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:33.290 [D][0x7f4f0b360c80] keyPressEvent
+22:30:33.610 [D][0x7f4f0b360c80] keyPressEvent
+22:30:33.806 [D][0x7f4f0b360c80] keyPressEvent
+22:30:33.806 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:33.928 [D][0x7f4f0b360c80] keyPressEvent
+22:30:34.231 [D][0x7f4f0b360c80] keyPressEvent
+22:30:34.403 [D][0x7f4f0b360c80] keyPressEvent
+22:30:34.603 [D][0x7f4f0b360c80] keyPressEvent
+22:30:34.603 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:34.882 [D][0x7f4f0b360c80] keyPressEvent
+22:30:34.882 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:35.039 [D][0x7f4f0b360c80] keyPressEvent
+22:30:35.039 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:35.337 [D][0x7f4f0b360c80] keyPressEvent
+22:30:35.510 [D][0x7f4f0b360c80] keyPressEvent
+22:30:35.730 [D][0x7f4f0b360c80] keyPressEvent
+22:30:35.730 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:36.230 [D][0x7f4f0b360c80] keyPressEvent
+22:30:36.488 [D][0x7f4f0b360c80] keyPressEvent
+22:30:36.766 [D][0x7f4f0b360c80] keyPressEvent
+22:30:36.766 [I][0x7f4f0b360c80] Widget::sltHandlePageMsg nPageNo:1,sData:你好
+请按键取卡
+22:30:36.950 [D][0x7f4f0b360c80] keyPressEvent
+22:30:37.295 [D][0x7f4f0b360c80] keyPressEvent
+22:30:40.317 [D][0x7f4f0b360c80] keyPressEvent
+22:32:07.133 [I][0x7fb74a36bc80] RobotCtrlGX Start
+22:32:08.059 [D][0x7fb74a36bc80] CreateMsgHandler
+22:32:08.059 [D][0x7fb74a36bc80] ASvrHandler::ASvrHandler
+22:32:08.059 [D][MsgHandlerThread] ASvrHandler::run
+22:32:08.059 [D][MsgHandlerThread] ASvrHandler::initAtBegin
+22:32:08.059 [D][MsgHandlerThread] ASvrHandler::readIniCfg
+22:32:08.060 [I][MsgHandlerThread] LaneType: 1.
+22:32:08.060 [I][MsgHandlerThread] m_nTmpPlateSvrUrl:http://127.0.0.1:7000/license-plate.
+22:32:08.060 [I][MsgHandlerThread] IsDigitalMan:0.
+22:32:08.060 [I][MsgHandlerThread] DigitalManSvr:ws://127.0.0.1:8096/ATSDigitalHuman.
+22:32:08.061 [I][MsgHandlerThread] initSerialPort m_sSerialPort:/dev/ttyS0
+22:32:08.062 [E][MsgHandlerThread] Open serialport :/dev/ttyS0 fail!
+22:32:08.062 [D][MsgHandlerThread] ASvrHandler::createRobotHandle
+22:32:08.062 [I][MsgHandlerThread] 入口
+22:32:08.062 [I][MsgHandlerThread] m_pRobotCtrl 对象已正确初始化
+22:32:08.062 [D][MsgHandlerThread] 启动软件时发上电信息
+22:32:08.062 [D][MsgHandlerThread] ASvrHandler::initSpeaker
+22:32:08.062 [I][MsgHandlerThread] initSpeaker
+22:32:08.062 [D][MsgHandlerThread] applicationDirPath:/opt/Code/RobotGXProAPI-master/RobotCtrlGX/tts_sample.wav
+22:32:08.062 [D][MsgHandlerThread] ASvrHandler::initTempPlate
+22:32:08.062 [I][MsgHandlerThread] ArtcLog
+22:32:08.062 [I][RobotCtrl] aRobotCtrl::run
+22:32:08.063 [I][RobotCtrl] initSerialPort m_sSerialPort:/dev/ttyS1
+22:32:08.063 [D][SpeakerThread] speech init begin
+22:32:08.063 [E][RobotCtrl] Open serialport :/dev/ttyS1 fail!
+22:32:08.063 [I][RobotCtrl] thread RobotCtrl is started.
+22:32:08.100 [E][MsgHandlerThread] myOcr初始化失败
+22:32:08.126 [I][MsgHandlerThread] 界面HTTP服务端口：7001。
+22:32:08.126 [I][MsgHandlerThread] 启动HTTP服务成功。
+22:32:08.126 [I][MsgHandlerThread] WebSocket Server started on port 9002.
+22:32:08.126 [I][MsgHandlerThread] thread MsgHandlerThread is started.
+22:32:08.126 [I][MsgHandlerThread] 欢迎使用自助发卡系统
+22:32:08.126 [D][SpeakerThread] sltSpeechText:欢迎使用自助发卡系统
+22:32:08.140 [I][SpeakerThread] 正在合成 ...
+
+22:32:08.142 [E][SpeakerThread] QTTSAudioGet failed, error code: 10102.
+
+22:32:08.143 [E][SpeakerThread] text_to_speech failed, error code: 10102.
+
+22:32:08.444 [D][0x7fb74a36bc80] resizeEvent
+22:32:08.444 [D][0x7fb74a36bc80] screenGeometry screenWidth:2878 , screenHeight:1482
+22:32:08.456 [D][0x7fb74a36bc80] resizeEvent
+22:32:08.456 [D][0x7fb74a36bc80] screenGeometry screenWidth:2878 , screenHeight:1482
+22:32:08.561 [D][0x7fb74a36bc80] Widget::initAllMovie
+22:32:50.068 [D][0x7fb74a36bc80] keyPressEvent
+22:32:56.090 [D][0x7fb74a36bc80] keyPressEvent
+22:32:59.646 [D][0x7fb74a36bc80] keyPressEvent
+22:38:20.751 [I][0x7fdd92c48c80] RobotCtrlGX Start
+22:38:21.672 [D][0x7fdd92c48c80] CreateMsgHandler
+22:38:21.673 [D][0x7fdd92c48c80] ASvrHandler::ASvrHandler
+22:38:21.673 [D][MsgHandlerThread] ASvrHandler::run
+22:38:21.673 [D][MsgHandlerThread] ASvrHandler::initAtBegin
+22:38:21.673 [D][MsgHandlerThread] ASvrHandler::readIniCfg
+22:38:21.673 [I][MsgHandlerThread] LaneType: 1.
+22:38:21.674 [I][MsgHandlerThread] m_nTmpPlateSvrUrl:http://127.0.0.1:7000/license-plate.
+22:38:21.674 [I][MsgHandlerThread] IsDigitalMan:0.
+22:38:21.674 [I][MsgHandlerThread] DigitalManSvr:ws://127.0.0.1:8096/ATSDigitalHuman.
+22:38:21.674 [I][MsgHandlerThread] initSerialPort m_sSerialPort:/dev/ttyS0
+22:38:21.675 [E][MsgHandlerThread] Open serialport :/dev/ttyS0 fail!
+22:38:21.675 [D][MsgHandlerThread] ASvrHandler::createRobotHandle
+22:38:21.675 [I][MsgHandlerThread] 入口
+22:38:21.675 [I][MsgHandlerThread] m_pRobotCtrl 对象已正确初始化
+22:38:21.675 [D][MsgHandlerThread] 启动软件时发上电信息
+22:38:21.675 [D][MsgHandlerThread] ASvrHandler::initSpeaker
+22:38:21.675 [I][MsgHandlerThread] initSpeaker
+22:38:21.675 [I][RobotCtrl] aRobotCtrl::run
+22:38:21.675 [D][MsgHandlerThread] applicationDirPath:/opt/Code/RobotGXProAPI-master/RobotCtrlGX/tts_sample.wav
+22:38:21.675 [I][RobotCtrl] initSerialPort m_sSerialPort:/dev/ttyS1
+22:38:21.675 [D][MsgHandlerThread] ASvrHandler::initTempPlate
+22:38:21.675 [I][MsgHandlerThread] ArtcLog
+22:38:21.675 [E][RobotCtrl] Open serialport :/dev/ttyS1 fail!
+22:38:21.675 [I][RobotCtrl] thread RobotCtrl is started.
+22:38:21.676 [D][SpeakerThread] speech init begin
+22:38:21.713 [E][MsgHandlerThread] myOcr初始化失败
+22:38:21.738 [I][MsgHandlerThread] 界面HTTP服务端口：7001。
+22:38:21.738 [I][MsgHandlerThread] 启动HTTP服务成功。
+22:38:21.738 [I][MsgHandlerThread] WebSocket Server started on port 9002.
+22:38:21.738 [I][MsgHandlerThread] thread MsgHandlerThread is started.
+22:38:21.738 [I][MsgHandlerThread] 欢迎使用自助发卡系统
+22:38:21.738 [D][SpeakerThread] sltSpeechText:欢迎使用自助发卡系统
+22:38:21.752 [I][SpeakerThread] 正在合成 ...
+
+22:38:21.755 [E][SpeakerThread] QTTSAudioGet failed, error code: 10102.
+
+22:38:21.756 [E][SpeakerThread] text_to_speech failed, error code: 10102.
+
+22:38:22.055 [D][0x7fdd92c48c80] resizeEvent
+22:38:22.055 [D][0x7fdd92c48c80] screenGeometry screenWidth:2878 , screenHeight:1482
+22:38:22.066 [D][0x7fdd92c48c80] resizeEvent
+22:38:22.066 [D][0x7fdd92c48c80] screenGeometry screenWidth:2878 , screenHeight:1482
+22:38:22.182 [D][0x7fdd92c48c80] Widget::initAllMovie
+22:38:49.230 [D][0x7fdd92c48c80] keyPressEvent
+22:42:07.922 [I][0x7fde9611fc80] RobotCtrlGX Start
+22:42:08.871 [D][0x7fde9611fc80] CreateMsgHandler
+22:42:08.871 [D][0x7fde9611fc80] ASvrHandler::ASvrHandler
+22:42:08.871 [D][MsgHandlerThread] ASvrHandler::run
+22:42:08.871 [D][MsgHandlerThread] ASvrHandler::initAtBegin
+22:42:08.871 [D][MsgHandlerThread] ASvrHandler::readIniCfg
+22:42:08.872 [I][MsgHandlerThread] LaneType: 1.
+22:42:08.872 [I][MsgHandlerThread] m_nTmpPlateSvrUrl:http://127.0.0.1:7000/license-plate.
+22:42:08.872 [I][MsgHandlerThread] IsDigitalMan:0.
+22:42:08.872 [I][MsgHandlerThread] DigitalManSvr:ws://127.0.0.1:8096/ATSDigitalHuman.
+22:42:08.872 [I][MsgHandlerThread] initSerialPort m_sSerialPort:/dev/ttyS0
+22:42:08.873 [E][MsgHandlerThread] Open serialport :/dev/ttyS0 fail!
+22:42:08.873 [D][MsgHandlerThread] ASvrHandler::createRobotHandle
+22:42:08.873 [I][MsgHandlerThread] 入口
+22:42:08.873 [I][MsgHandlerThread] m_pRobotCtrl 对象已正确初始化
+22:42:08.873 [D][MsgHandlerThread] 启动软件时发上电信息
+22:42:08.873 [D][MsgHandlerThread] ASvrHandler::initSpeaker
+22:42:08.873 [I][MsgHandlerThread] initSpeaker
+22:42:08.874 [D][MsgHandlerThread] applicationDirPath:/opt/Code/RobotGXProAPI-master/RobotCtrlGX/tts_sample.wav
+22:42:08.874 [D][MsgHandlerThread] ASvrHandler::initTempPlate
+22:42:08.874 [I][MsgHandlerThread] ArtcLog
+22:42:08.874 [I][RobotCtrl] aRobotCtrl::run
+22:42:08.874 [D][SpeakerThread] speech init begin
+22:42:08.874 [I][RobotCtrl] initSerialPort m_sSerialPort:/dev/ttyS1
+22:42:08.875 [E][RobotCtrl] Open serialport :/dev/ttyS1 fail!
+22:42:08.875 [I][RobotCtrl] thread RobotCtrl is started.
+22:42:08.907 [E][MsgHandlerThread] myOcr初始化失败
+22:42:08.931 [I][MsgHandlerThread] 界面HTTP服务端口：7001。
+22:42:08.932 [I][MsgHandlerThread] 启动HTTP服务成功。
+22:42:08.932 [I][MsgHandlerThread] WebSocket Server started on port 9002.
+22:42:08.932 [I][MsgHandlerThread] thread MsgHandlerThread is started.
+22:42:08.932 [I][MsgHandlerThread] 欢迎使用自助发卡系统
+22:42:08.932 [D][SpeakerThread] sltSpeechText:欢迎使用自助发卡系统
+22:42:08.945 [I][SpeakerThread] 正在合成 ...
+
+22:42:08.948 [E][SpeakerThread] QTTSAudioGet failed, error code: 10102.
+
+22:42:08.949 [E][SpeakerThread] text_to_speech failed, error code: 10102.
+
+22:42:09.247 [D][0x7fde9611fc80] resizeEvent
+22:42:09.248 [D][0x7fde9611fc80] screenGeometry screenWidth:2878 , screenHeight:1482
+22:42:09.259 [D][0x7fde9611fc80] resizeEvent
+22:42:09.259 [D][0x7fde9611fc80] screenGeometry screenWidth:2878 , screenHeight:1482
+22:42:09.374 [D][0x7fde9611fc80] Widget::initAllMovie
+22:43:50.957 [D][0x7fde9611fc80] keyPressEvent
+22:44:39.363 [I][0x7f63aa303c80] RobotCtrlGX Start
+22:44:40.513 [D][0x7f63aa303c80] CreateMsgHandler
+22:44:40.513 [D][0x7f63aa303c80] ASvrHandler::ASvrHandler
+22:44:40.513 [D][MsgHandlerThread] ASvrHandler::run
+22:44:40.513 [D][MsgHandlerThread] ASvrHandler::initAtBegin
+22:44:40.513 [D][MsgHandlerThread] ASvrHandler::readIniCfg
+22:44:40.515 [I][MsgHandlerThread] LaneType: 1.
+22:44:40.515 [I][MsgHandlerThread] m_nTmpPlateSvrUrl:http://127.0.0.1:7000/license-plate.
+22:44:40.515 [I][MsgHandlerThread] IsDigitalMan:0.
+22:44:40.515 [I][MsgHandlerThread] DigitalManSvr:ws://127.0.0.1:8096/ATSDigitalHuman.
+22:44:40.516 [I][MsgHandlerThread] initSerialPort m_sSerialPort:/dev/ttyS0
+22:44:40.518 [E][MsgHandlerThread] Open serialport :/dev/ttyS0 fail!
+22:44:40.518 [D][MsgHandlerThread] ASvrHandler::createRobotHandle
+22:44:40.518 [I][MsgHandlerThread] 入口
+22:44:40.518 [I][MsgHandlerThread] m_pRobotCtrl 对象已正确初始化
+22:44:40.518 [D][MsgHandlerThread] 启动软件时发上电信息
+22:44:40.518 [D][MsgHandlerThread] ASvrHandler::initSpeaker
+22:44:40.518 [I][MsgHandlerThread] initSpeaker
+22:44:40.518 [D][MsgHandlerThread] applicationDirPath:/opt/Code/RobotGXProAPI-master/RobotCtrlGX/tts_sample.wav
+22:44:40.518 [I][RobotCtrl] aRobotCtrl::run
+22:44:40.518 [I][RobotCtrl] initSerialPort m_sSerialPort:/dev/ttyS1
+22:44:40.518 [D][MsgHandlerThread] ASvrHandler::initTempPlate
+22:44:40.518 [I][MsgHandlerThread] ArtcLog
+22:44:40.518 [D][SpeakerThread] speech init begin
+22:44:40.518 [E][RobotCtrl] Open serialport :/dev/ttyS1 fail!
+22:44:40.518 [I][RobotCtrl] thread RobotCtrl is started.
+22:44:40.551 [E][MsgHandlerThread] myOcr初始化失败
+22:44:40.576 [I][MsgHandlerThread] 界面HTTP服务端口：7001。
+22:44:40.576 [I][MsgHandlerThread] 启动HTTP服务成功。
+22:44:40.577 [I][MsgHandlerThread] WebSocket Server started on port 9002.
+22:44:40.577 [I][MsgHandlerThread] thread MsgHandlerThread is started.
+22:44:40.577 [I][MsgHandlerThread] 欢迎使用自助发卡系统
+22:44:40.577 [D][SpeakerThread] sltSpeechText:欢迎使用自助发卡系统
+22:44:40.590 [I][SpeakerThread] 正在合成 ...
+
+22:44:40.593 [E][SpeakerThread] QTTSAudioGet failed, error code: 10102.
+
+22:44:40.594 [E][SpeakerThread] text_to_speech failed, error code: 10102.
+
+22:44:40.899 [D][0x7f63aa303c80] resizeEvent
+22:44:40.899 [D][0x7f63aa303c80] screenGeometry screenWidth:2878 , screenHeight:1482
+22:44:40.911 [D][0x7f63aa303c80] resizeEvent
+22:44:40.911 [D][0x7f63aa303c80] screenGeometry screenWidth:2878 , screenHeight:1482
+22:44:41.030 [D][0x7f63aa303c80] Widget::initAllMovie
+22:45:55.753 [D][0x7f63aa303c80] keyPressEvent
+22:47:27.704 [I][0x7fd736e9fc80] RobotCtrlGX Start
+22:47:28.625 [D][0x7fd736e9fc80] CreateMsgHandler
+22:47:28.625 [D][0x7fd736e9fc80] ASvrHandler::ASvrHandler
+22:47:28.626 [D][MsgHandlerThread] ASvrHandler::run
+22:47:28.626 [D][MsgHandlerThread] ASvrHandler::initAtBegin
+22:47:28.626 [D][MsgHandlerThread] ASvrHandler::readIniCfg
+22:47:28.626 [I][MsgHandlerThread] LaneType: 1.
+22:47:28.626 [I][MsgHandlerThread] m_nTmpPlateSvrUrl:http://127.0.0.1:7000/license-plate.
+22:47:28.626 [I][MsgHandlerThread] IsDigitalMan:0.
+22:47:28.626 [I][MsgHandlerThread] DigitalManSvr:ws://127.0.0.1:8096/ATSDigitalHuman.
+22:47:28.626 [I][MsgHandlerThread] initSerialPort m_sSerialPort:/dev/ttyS0
+22:47:28.628 [E][MsgHandlerThread] Open serialport :/dev/ttyS0 fail!
+22:47:28.628 [D][MsgHandlerThread] ASvrHandler::createRobotHandle
+22:47:28.628 [I][MsgHandlerThread] 入口
+22:47:28.628 [I][MsgHandlerThread] m_pRobotCtrl 对象已正确初始化
+22:47:28.628 [D][MsgHandlerThread] 启动软件时发上电信息
+22:47:28.628 [D][MsgHandlerThread] ASvrHandler::initSpeaker
+22:47:28.628 [I][MsgHandlerThread] initSpeaker
+22:47:28.628 [D][MsgHandlerThread] applicationDirPath:/opt/Code/RobotGXProAPI-master/RobotCtrlGX/tts_sample.wav
+22:47:28.628 [D][MsgHandlerThread] ASvrHandler::initTempPlate
+22:47:28.628 [I][MsgHandlerThread] ArtcLog
+22:47:28.628 [I][RobotCtrl] aRobotCtrl::run
+22:47:28.628 [I][RobotCtrl] initSerialPort m_sSerialPort:/dev/ttyS1
+22:47:28.629 [E][RobotCtrl] Open serialport :/dev/ttyS1 fail!
+22:47:28.629 [I][RobotCtrl] thread RobotCtrl is started.
+22:47:28.629 [D][SpeakerThread] speech init begin
+22:47:28.661 [E][MsgHandlerThread] myOcr初始化失败
+22:47:28.683 [I][MsgHandlerThread] 界面HTTP服务端口：7001。
+22:47:28.683 [I][MsgHandlerThread] 启动HTTP服务成功。
+22:47:28.683 [I][MsgHandlerThread] WebSocket Server started on port 9002.
+22:47:28.683 [I][MsgHandlerThread] thread MsgHandlerThread is started.
+22:47:28.683 [I][MsgHandlerThread] 欢迎使用自助发卡系统
+22:47:28.683 [D][SpeakerThread] sltSpeechText:欢迎使用自助发卡系统
+22:47:28.697 [I][SpeakerThread] 正在合成 ...
+
+22:47:28.700 [E][SpeakerThread] QTTSAudioGet failed, error code: 10102.
+
+22:47:28.700 [E][SpeakerThread] text_to_speech failed, error code: 10102.
+
+22:47:29.007 [D][0x7fd736e9fc80] resizeEvent
+22:47:29.007 [D][0x7fd736e9fc80] screenGeometry screenWidth:2878 , screenHeight:1482
+22:47:29.017 [D][0x7fd736e9fc80] resizeEvent
+22:47:29.017 [D][0x7fd736e9fc80] screenGeometry screenWidth:2878 , screenHeight:1482
+22:47:29.128 [D][0x7fd736e9fc80] Widget::initAllMovie
+22:48:32.040 [I][MsgHandlerThread] New WebSocket connection established.
+22:48:56.137 [I][MsgHandlerThread] WebSocket received: {"command": "cardout", "timestamp": timestamp}
+22:49:08.921 [D][0x7fd736e9fc80] keyPressEvent

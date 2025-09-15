@@ -1,0 +1,183 @@
+00:00:01.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:00:02.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:00:11.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:00:16.007 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:00:17.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:00:26.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:00:31.004 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:00:32.006 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:00:41.005 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:00:46.004 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:00:47.006 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:00:56.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:01:01.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:01:02.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:01:11.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:01:16.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:01:17.011 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:01:26.004 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:01:31.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:01:32.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:01:41.005 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:01:46.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:01:47.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:01:56.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:02:01.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:02:02.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:02:11.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:02:16.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:02:17.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:02:26.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:02:31.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:02:32.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:02:41.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:02:46.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:02:47.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:02:56.004 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:03:01.004 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:03:02.006 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:03:11.003 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:03:16.004 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:03:17.005 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:03:26.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:03:31.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:03:32.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:03:41.009 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:03:46.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:03:47.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:03:56.003 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:04:01.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:04:02.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:04:11.003 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:04:16.006 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:04:17.007 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:04:26.004 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:04:31.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:04:32.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:04:41.007 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:04:46.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:04:47.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:04:56.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:05:01.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:05:02.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:05:11.009 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:05:16.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:05:17.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:05:26.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:05:31.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:05:32.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:05:41.007 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:05:46.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:05:47.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:05:56.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:06:01.004 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:06:02.006 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:06:11.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:06:16.005 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:06:17.007 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:06:26.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:06:31.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:06:32.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:06:41.004 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:06:46.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:06:47.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:06:56.004 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:07:01.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:07:02.011 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:07:11.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:07:16.009 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:07:17.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:07:26.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:07:31.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:07:32.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:07:41.009 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:07:46.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:07:47.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:07:56.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:08:01.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:08:02.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:08:11.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:08:16.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:08:17.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:08:26.004 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:08:31.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:08:32.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:08:41.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:08:46.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:08:47.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:08:56.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:09:01.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:09:02.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:09:11.004 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:09:16.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:09:17.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:09:26.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:09:31.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:09:32.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:09:41.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:09:46.007 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:09:47.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:09:56.011 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:10:01.004 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:10:02.006 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:10:11.007 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:10:16.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:10:17.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:10:26.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:10:31.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:10:32.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:10:41.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:10:46.004 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:10:47.014 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:10:56.007 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:11:01.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:11:02.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:11:11.007 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:11:16.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:11:17.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:11:26.004 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:11:31.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:11:32.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:11:41.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:11:46.007 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:11:47.009 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:11:56.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:12:01.009 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:12:02.011 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:12:11.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:12:16.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:12:17.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:12:26.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:12:31.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:12:32.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:12:41.009 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:12:46.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:12:47.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:12:56.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:13:01.003 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:13:02.005 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:13:11.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:13:16.007 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:13:17.008 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:13:26.006 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:13:31.004 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:13:32.007 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:13:41.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:13:46.005 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:13:47.007 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:13:56.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:14:01.004 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:14:02.006 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:14:11.004 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:14:16.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:14:17.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:14:26.006 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:14:31.006 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:14:32.008 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:14:41.008 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:14:46.007 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:14:47.008 [I][MsgHandlerThread] onTmpPlateError: Connection refused
+00:14:56.012 [I][MsgHandlerThread] ASvrHandler::sltCheckTmpHeart: 周一 7月 21 23:47:56 2025
+00:15:01.008 [I][MsgHandlerThread] ASvrHandler::tryToConnectTmpPlate
+00:15:01.830 [D][0x7faf60122c80] keyPressEvent
+00:15:02.010 [I][MsgHandlerThread] onTmpPlateError: Connection refused
